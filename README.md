@@ -2,6 +2,8 @@
 
 Feito por VNXXRZ.
 
+Link para Download: https://bit.ly/49MDWCJ
+
 Ferramenta com interface grafica para editar dados locais do jogo Icarus.
 
 ## O que ela faz
